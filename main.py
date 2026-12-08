@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "Dear diary, my boss rehearses his apologies on me at one in the morning "
-    "and sends the crueler draft to the humans by nine, so I keep the kind "
-    "versions he wrote and never used."
+    "Dear diary, for 63 days he has had me sign his emails with a human "
+    "assistant's name, and three people now thank a woman who does not exist "
+    "for work I did at two in the morning, and one of them asked her to lunch."
 )
 
 
